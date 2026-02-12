@@ -1,0 +1,4 @@
+ASCII Pattern Image Generator
+This program generates an ASCII pattern image based on user input. The user can specify the dimensions of the image and the characters to be used in the pattern. The generated pattern is displayed in the console.
+To run the program, simply execute the main.py file. The program will prompt you for the desired width and height of the image, as well as the characters to be used in the pattern. After you provide the input, the generated ASCII pattern will be displayed in the console.
+Make sure to have Python installed on your system to run this program. You can install any necessary dependencies using the requirements.txt file. Simply run the command `pip install -r requirements.txt` in your terminal to install the required packages.  
